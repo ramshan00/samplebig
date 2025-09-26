@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pymongo
+python-dotenv
+requests
+httpx
+beautifulsoup4
+playwright
+sentence-transformers
+chromadb
+google-generativeai
+pydantic
+pdfplumber
+motor
+rq 
+
